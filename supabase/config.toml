@@ -1,0 +1,2 @@
+[functions.gemini-vision-ocr]
+verify_jwt = false

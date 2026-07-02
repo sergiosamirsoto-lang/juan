@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /?pagina=cotizaciones
+
+Sitemap: https://pvcsolution.online/sitemap.xml
